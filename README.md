@@ -4,3 +4,7 @@ também concluir alguns cursos técnicos no SENAI , curso de desenho técnico me
 <img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/59d67c7a-2aa6-41c4-b2b5-edfb369edc11" />
 <img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/e5b5f5d9-f69b-47fa-92ba-fe358b3c783e" />
 
+<a href="http://api.whatsapp.com/send?1=pt_BR&phone=11970982015" alt="whatsapp"
+<img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/e5b5f5d9-f69b-47fa-92ba-fe358b3c783e" />
+
+</a>
