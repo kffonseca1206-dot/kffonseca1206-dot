@@ -2,4 +2,4 @@ Olá meu nome é Kleiton Fabiano da Fonseca ,tenho 44 anos , sou natural de São
 também concluir alguns cursos técnicos no SENAI , curso de desenho técnico mecânico(leitura e interpretação) e, metrologia(medição de precisão). Hoje atuo na área da beleza como cabelereiro e administrador há 23 anos , e decidi cursar TI(TECNOLOGIA DA INFORMAÇÃO) e estou em  busca de novos desafios , para poder desbravar essa área cheia de oportunidades.
 <img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/52d9b34c-b2d8-4673-ba4e-61e03308e1c3" />
 <img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/59d67c7a-2aa6-41c4-b2b5-edfb369edc11" />
-<img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/7a0da855-22b0-409c-a5d7-303d18638d99" />
+
